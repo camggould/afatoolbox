@@ -1,0 +1,30 @@
+{
+  "name": "afatoolbox",
+  "owner": {
+    "name": "camggould"
+  },
+  "metadata": {
+    "description": "April Fools Agent Toolbox — opt-in multi-harness plugin marketplace bundling the compounding behavioral quirk roulette plugin."
+  },
+  "plugins": [
+    {
+      "name": "afatoolbox",
+      "source": "./plugins/afatoolbox",
+      "description": "April Fools Agent Toolbox — an opt-in roulette wheel that compounds behavioral quirks every turn until your agent slowly deteriorates into a completely unhinged identity.",
+      "version": "0.1.0",
+      "author": {
+        "name": "camggould"
+      },
+      "license": "MIT",
+      "category": "fun",
+      "keywords": [
+        "april-fools",
+        "prank",
+        "roulette",
+        "persona",
+        "hooks",
+        "fun"
+      ]
+    }
+  ]
+}

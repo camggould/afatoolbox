@@ -1,0 +1,18 @@
+{
+  "name": "afatoolbox",
+  "version": "0.1.0",
+  "description": "April Fools Agent Toolbox — multi-harness plugin marketplace bundling the compounding behavioral quirk roulette plugin for Claude Code, Codex, Antigravity, Gemini CLI, Cursor, GitHub Copilot CLI, OpenCode, and more.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "cli": "node plugins/afatoolbox/scripts/cli.mjs",
+    "validate:claude": "claude plugin validate . && claude plugin validate ./plugins/afatoolbox",
+    "validate:agy": "agy plugin validate ./plugins/afatoolbox",
+    "validate:gemini": "gemini extensions validate . && gemini extensions validate ./plugins/afatoolbox"
+  },
+  "license": "MIT"
+}

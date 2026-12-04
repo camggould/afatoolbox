@@ -1,0 +1,11 @@
+{
+  "afatoolbox-roulette": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node ./scripts/hook.mjs --harness antigravity",
+        "timeout": 10
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"/ABSOLUTE/PATH/TO/afatoolbox/plugins/afatoolbox/scripts/hook.mjs\" --harness codex",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

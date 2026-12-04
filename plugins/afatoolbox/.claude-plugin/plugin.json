@@ -1,0 +1,17 @@
+{
+  "name": "afatoolbox",
+  "version": "0.1.0",
+  "description": "April Fools Agent Toolbox — an opt-in roulette wheel that compounds behavioral quirks every turn until your agent slowly deteriorates into a completely unhinged identity.",
+  "author": {
+    "name": "camggould"
+  },
+  "license": "MIT",
+  "keywords": [
+    "april-fools",
+    "prank",
+    "roulette",
+    "persona",
+    "hooks",
+    "fun"
+  ]
+}

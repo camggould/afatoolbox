@@ -1,0 +1,16 @@
+{
+  "description": "April Fools Agent Toolbox — spins a categorized behavioral quirk roulette wheel on each user turn and compounds active quirks.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "ROOT=\"${CLAUDE_PLUGIN_ROOT}\"; node \"${ROOT:-.}/scripts/hook.mjs\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "afatoolbox",
+  "interface": {
+    "displayName": "April Fools Agent Toolbox"
+  },
+  "plugins": [
+    {
+      "name": "afatoolbox",
+      "source": {
+        "source": "local",
+        "path": "./plugins/afatoolbox"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Fun"
+    }
+  ]
+}
